@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Profil Saya</title>
+  </head>
+  <body>
+    <!-- Heading -->
+    <h1>Profil Mahasiswa</h1>
+
+    <!-- Paragraf -->
+    <p>
+      Halo! Nama saya <b>Derryell Josua Ekklesio Pandiangan</b>. Saya seorang
+      mahasiswa jurusan Teknik Informatika yang tertarik pada pengembangan web
+      dan pemrograman.
+    </p>
+
+    <!-- Gambar -->
+    <img src="images\foto.jpg" alt="Foto Profil" width="200" />
+
+    <!-- List -->
+    <h2>Hobi Saya:</h2>
+    <ul>
+      <li>Mendengarkan musik</li>
+      <li>Olahraga</li>
+      <li>Koding</li>
+    </ul>
+
+    <!-- Tabel -->
+    <h2>Pendidikan</h2>
+    <table border="1" cellpadding="5">
+      <tr>
+        <th>Tahun</th>
+        <th>Sekolah</th>
+      </tr>
+      <tr>
+        <td>2021 - 2024</td>
+        <td>SMAS Santo Tarcisius Dumai</td>
+      </tr>
+      <tr>
+        <td>2024 - Sekarang</td>
+        <td>Institut Teknologi Sepuluh Nopember</td>
+      </tr>
+    </table>
+
+    <!-- Form -->
+    <h2>Kontak Saya</h2>
+    <h2>Kontak Saya</h2>
+    <form onsubmit="sendToWA(event)">
+      <label>Nama:</label><br />
+      <input type="text" id="nama" /><br /><br />
+
+      <label>Pesan:</label><br />
+      <textarea id="pesan" rows="4" cols="30"></textarea><br /><br />
+
+      <input type="submit" value="Kirim via WhatsApp" />
+    </form>
+
+    <script>
+      function sendToWA(event) {
+        event.preventDefault();
+
+        let nama = document.getElementById("nama").value;
+        let pesan = document.getElementById("pesan").value;
+
+        let url =
+          "https://wa.me/6282171076965?text=" +
+          "Halo, saya " +
+          nama +
+          "%0A" +
+          pesan;
+
+        window.open(url, "_blank");
+      }
+    </script>
+
+    <!-- Link -->
+    <p>
+      Kunjungi <a href="https://github.com">GitHub</a> saya untuk melihat
+      project.
+    </p>
+  </body>
+</html>
